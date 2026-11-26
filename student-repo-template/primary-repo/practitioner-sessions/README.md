@@ -10,7 +10,7 @@ Each paragraph names two things:
 - one thing you learned that is not in the course readings
 - one question you would ask the practitioner if you had more time
 
-Nine sessions are scheduled and **at least seven paragraphs are required**.
+Eight sessions are scheduled and **at least six paragraphs are required**.
 
 **You do not have to attend live.** Every session is recorded and posted. Watching the recording
 earns the same credit as being on the call. Aim to post by the Sunday following the session.
@@ -19,7 +19,7 @@ December 10, 11:59 PM MT.
 
 ## 2. Practitioner Engagement, 100 points
 
-**Three longer analyses, chosen from across the nine sessions.** Due at the end of the semester.
+**Three longer analyses, chosen from across the eight sessions.** Due at the end of the semester.
 
 Use `engagement-01.md`, `engagement-02.md`, `engagement-03.md` in this directory. Each is one to
 two pages, six sections, and the grade turns on the section asking where the practitioner
