@@ -990,6 +990,8 @@ Document the model's analysis and your evaluation of its accuracy in the session
 
 ## Coding Agent Workshop — Workshop 9: AI in Nuclear Operations Risk Assessment
 
+> **Fall 2026:** Workshop 9 is not run this semester. W8 is the last workshop; its points moved to the Portfolio Capstone (270). This section is kept for reference.
+
 **Capability focus:** Full stack — all five capabilities used in combination. This is the most complex workshop in the course; use extended thinking at maximum effort throughout.
 
 **The task:** Produce a security risk assessment for introducing an AI-based anomaly detection system into a nuclear plant's control room. This is not a hypothetical future technology — nuclear utilities are actively evaluating and deploying AI monitoring systems, and the NRC is developing guidance on their use.

@@ -55,7 +55,7 @@ model as a capture-the-flag range or an authorized penetration-testing lab.
 
 ## Course Structure
 
-Nine workshops across 16 weeks, each anchored to a system from the nuclear plant architecture. Students select one system as their primary target in Week 1 and apply each subsequent workshop to a system from a sequencing plan they build themselves — all 11 systems must appear across the semester.
+Eight workshops across 16 weeks, each anchored to a system from the nuclear plant architecture. Students select one system as their primary target in Week 1 and apply each subsequent workshop to a system from a sequencing plan they build themselves — all 11 systems must appear across the semester.
 
 | Module | Week | Workshop Theme | Workshop Due |
 |---|---|---|---|
@@ -68,7 +68,7 @@ Nine workshops across 16 weeks, each anchored to a system from the nuclear plant
 | M6 — Defense & Detection | 11–12 | Monitoring Strategy & Supply Chain Security | Nov 16 |
 | M7 — Incident Response | 13 | IR in Nuclear Environments | Nov 30 |
 | M8 — Advanced & Emerging | 14–15 | Side Channels · AI & SMRs · Emerging Threats | Dec 7 |
-| M9 — Capstone | 16 | Ethics, Policy & Portfolio Synthesis | Dec 14 |
+| M9 — Capstone | 16 | Ethics, Policy & Portfolio Synthesis (no workshop; Ethics Paper and Portfolio Capstone) | — |
 | **Ethics Paper** | — | Personalized ethical dilemma (10-day window, issued ~Dec 8) | Dec 18 |
 | **Portfolio Capstone** | — | Integrated executive-level security assessment | Dec 18 |
 
@@ -124,10 +124,11 @@ Students select from this architecture in Week 1. All 11 systems must appear in 
 | Component | Points |
 |---|---|
 | Workshop 1 (System Selection, Sequencing Plan & Attack Surface Map) | 60 |
-| Workshops W2–W9 (8 × 30 pts) | 240 |
+| Workshops W2–W8 (7 × 30 pts) | 210 |
+| W3 Lab Build | 10 |
 | Midterm Scenario Exercise | 100 |
 | Ethics Paper | 150 |
-| Portfolio Capstone | 250 |
+| Portfolio Capstone | 270 |
 | Participation | 100 |
 | Practitioner Engagement | 100 |
 | **Total** | **1000** |
